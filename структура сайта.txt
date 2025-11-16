@@ -1,0 +1,107 @@
+index.php - Главная страница
+
+pages/ - Публичные страницы сайта
+   about.php - О нас
+   portfolio.php - Наши работы
+   contacts.php - Контакты
+   zayavki.php - Форма заявки
+   auth.php - Авторизация
+   register.php - Регистрация
+
+   admin/ - Страницы админ-панели
+      dashboard.php - Главная админки (статистика)
+      zayavki.php - Управление заявками
+      contacts.php - Обращения клиентов
+      users.php - Управление пользователями
+
+   user/ - Страницы личного кабинета
+      cabinet.php - Главная личного кабинета
+      my_zayavki.php - Мои заявки
+      profile.php - Редактирование профиля
+
+application/ - Логика приложения
+   connect/ - Подключение к БД
+      connect.php - Файл подключения
+
+   processing/ - Обработка форм и действий
+      admin_processing/ - Обработка для админа
+         zayavki_actions.php - Одобрение/отклонение заявок
+         contacts_actions.php - Обработка обращений
+         users_actions.php - Управление пользователями
+
+      user_processing/ - Обработка для пользователя
+         zayavki_create.php - Создание заявки
+         profile_update.php - Обновление профиля
+
+      public_processing/ - Публичная обработка
+         auth_process.php - Обработка авторизации
+         register_process.php - Обработка регистрации
+         contact_process.php - Обработка контактной формы
+
+components/ - Переиспользуемые элементы
+   header.php - Шапка сайта
+   footer.php - Подвал
+   navigation.php - Навигационное меню
+
+   admin_components/ - Компоненты для админ-панели
+      zayavki_table.php - Таблица всех заявок
+      contacts_table.php - Таблица обращений
+      users_table.php - Таблица пользователей
+      stats_cards.php - Карточки статистики
+
+   user_components/ - Компоненты для личного кабинета
+      my_zayavki_table.php - Таблица моих заявок
+      profile_info.php - Блок информации профиля
+
+   public_components/ - Публичные компоненты
+      hero_section.php - Главный баннер
+      services_cards.php - Карточки услуг
+      otziv_block.php - Блок отзывов
+
+styles/ - Все стили
+   pages/ - Стили для страниц
+      index.css - Главная страница
+
+      public_pages/ - Стили публичных страниц
+         about.css - О нас
+         portfolio.css - Портфолио
+         contacts.css - Контакты
+         zayavki.css - Страница заявки
+         auth.css - Авторизация/регистрация
+
+      admin_pages/ - Стили для админ-панели
+         dashboard.css - Главная админки
+         zayavki.css - Управление заявками
+         contacts.css - Обращения
+         users.css - Управление пользователями
+
+      user_pages/ - Стили для личного кабинета
+         cabinet.css - Главная ЛК
+         my_zayavki.css - Мои заявки
+         profile.css - Профиль
+
+   modules/ - Стили для модулей
+      forms.css - Формы
+      tables.css - Таблицы
+      buttons.css - Кнопки
+      cards.css - Карточки
+      modals.css - Модальные окна (на будущее)
+
+   layout/ - Стили структурных элементов
+      header.css - Шапка
+      footer.css - Подвал
+      navigation.css - Навигация
+
+   global.css - Глобальные стили (reset, переменные)
+   main.css - Главный файл (импортирует все)
+
+images/ - Изображения
+   logo.png - Логотип
+   portfolio/ - Фото работ
+   uploads/ - Загруженные файлы
+
+Моя бд/ - База данных
+   dekko_furniture.sql - Полный дамп БД
+   schema.sql - Только структура таблиц
+
+logout.php - Выход из системы

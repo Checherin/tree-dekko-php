@@ -1,0 +1,20 @@
+User-agent: *
+# 1. Логика и компоненты веб-сайта
+Disallow: /pages/admin/
+Disallow: /pages/user/
+# 2. Логика и компоненты веб-сайта
+Disallow: /application/
+Disallow: /components/
+Disallow: /images/uploads/
+# 3. Ненужные для SEO-оптимизации веб-страницы и скрипты
+Disallow: /pages/auth.php
+Disallow: /pages/register.php
+Disallow: /pages/zayavki.php
+Disallow: /logout.php
+Disallow: /Моя бд/
+# 4. Карта веб-сайта
+Sitemap: https://dekko-mebel.ru/sitemap.xml
+
+
+# Craw-delay не указан тк я узнал, что он уже не поддерживается яндекс и гугл ботами.
+# robots.txt работает по принципу "все, что не запрещено - разрешено для индексации".
